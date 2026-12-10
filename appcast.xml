@@ -6,16 +6,16 @@
     <description>Sneaky macOS desktop releases</description>
     <language>en</language>
     <item>
-      <title>Sneaky 0.5.31</title>
-      <pubDate>Tue, 08 Dec 2026 13:14:50 +0000</pubDate>
-      <sparkle:releaseNotesLink>https://github.com/anymorph-ai/sneaky-releases/releases/tag/v0.5.31</sparkle:releaseNotesLink>
-      <sparkle:version>0.5.31</sparkle:version>
-      <sparkle:shortVersionString>0.5.31</sparkle:shortVersionString>
+      <title>Sneaky 0.5.32</title>
+      <pubDate>Thu, 10 Dec 2026 06:38:45 +0000</pubDate>
+      <sparkle:releaseNotesLink>https://github.com/anymorph-ai/sneaky-releases/releases/tag/v0.5.32</sparkle:releaseNotesLink>
+      <sparkle:version>0.5.32</sparkle:version>
+      <sparkle:shortVersionString>0.5.32</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/anymorph-ai/sneaky-releases/releases/download/v0.5.31/Sneaky-0.5.31-darwin-arm64.zip"
-        length="18109206"
-        type="application/octet-stream" sparkle:edSignature="i9Rs5D8iazbroYzEA7e6ioQTarmXETpRPpgfskO2famRRnJAM/ACr9Vr1lbiXLhHQb95RC4glsmsmLEXI+HTBA==" />
+        url="https://github.com/anymorph-ai/sneaky-releases/releases/download/v0.5.32/Sneaky-0.5.32-darwin-arm64.zip"
+        length="18110031"
+        type="application/octet-stream" sparkle:edSignature="uxdiikXKcfXMw75bLyXziWPYwUHdKnl+lNXSDPNdQqGrX7uVB/GGzZaH2P/k+5lRO32DDT6lmpUXzto25gCfDQ==" />
     </item>
   </channel>
 </rss>
